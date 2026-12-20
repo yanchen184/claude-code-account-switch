@@ -14,7 +14,7 @@
 
 ```
 請幫我安裝 ccs 多帳號切換系統：
-1. git clone https://github.com/yanchen184/ccs-claude-code-switch.git ~/.claude/skills/ccs-switch
+1. git clone https://github.com/yanchen184/claude-code-account-switch.git ~/.claude/skills/ccs-switch
 2. 確認 fzf 已安裝（沒有就 brew install fzf 或 apt install fzf）
 3. 跑 bash ~/.claude/skills/ccs-switch/scripts/install.sh
 4. 確認 ~/bin 在我的 PATH
@@ -24,7 +24,7 @@
 或自己手動裝：
 
 ```bash
-git clone https://github.com/yanchen184/ccs-claude-code-switch.git ~/.claude/skills/ccs-switch
+git clone https://github.com/yanchen184/claude-code-account-switch.git ~/.claude/skills/ccs-switch
 brew install fzf        # macOS；Linux 用 apt/dnf install fzf
 bash ~/.claude/skills/ccs-switch/scripts/install.sh
 ```
